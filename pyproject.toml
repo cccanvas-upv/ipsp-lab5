@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipsp-lab5"
+version = "0.1.0"
+description = "IPSP Laboratory 5: Programmable Photonics with MZI unit cells and waveguide meshes."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.29",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+validation = [
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+]
+
+[tool.setuptools]
+py-modules = ["programmable_photonics"]
