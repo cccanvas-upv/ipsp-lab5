@@ -11,3 +11,5 @@ wheels/
 
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
+
+TEACHING_GUIDE.md
