@@ -75,7 +75,6 @@ For notebook validation or re-execution tooling, install the optional dependenci
 - [`50_Programmable_Photonics.ipynb`](./50_Programmable_Photonics.ipynb) — student notebook, including example outputs and figures.
 - [`programmable_photonics.py`](./programmable_photonics.py) — compact PUC models, square-mesh connectivity, reciprocal feedback solver and schematic plotting.
 - [`tests/test_physics.py`](./tests/test_physics.py) — physical consistency checks.
-- [`TEACHING_GUIDE.md`](./TEACHING_GUIDE.md) — Spanish teaching notes, suggested timing and reference answers.
 - [`pyproject.toml`](./pyproject.toml) and [`uv.lock`](./uv.lock) — project metadata and reproducible dependency definitions.
 - [`.python-version`](./.python-version) — Python version used for the laboratory.
 - [`.gitignore`](./.gitignore) — excludes generated Python files, virtual environments and notebook checkpoints.
