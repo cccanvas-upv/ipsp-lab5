@@ -36,7 +36,7 @@ The repository follows the setup of [Laboratory 3](https://github.com/cccanvas-u
 
 1. Open the cloned `ipsp-lab5` folder in Visual Studio Code.
 2. Install the Microsoft **Jupyter** extension if it is not already installed.
-3. Open [`50_Programmable_Photonics.ipynb`](./50_Programmable_Photonics.ipynb).
+3. Open [`50_Programmable_Photonics_STUDENT.ipynb`](./50_Programmable_Photonics_STUDENT.ipynb).
 4. Select the project environment as the notebook kernel. It should appear as `.venv` or `Python 3.12`.
 5. Run the cells from top to bottom and complete the exercises where indicated.
 
@@ -48,15 +48,16 @@ From the repository directory, launch JupyterLab using the project environment:
 uv run --with jupyterlab jupyter lab
 ```
 
-Then open [`50_Programmable_Photonics.ipynb`](./50_Programmable_Photonics.ipynb) in the browser tab that opens.
+Then open [`50_Programmable_Photonics_STUDENT.ipynb`](./50_Programmable_Photonics_STUDENT.ipynb) in the browser tab that opens.
 
 ## Laboratory activities
 
-- **LO1. Programmable Unit Cell:** derive the MZI transfer matrix and relate its two arm phases to bar/cross states, variable power coupling and common phase.
-- **LO2. Waveguide Mesh and Routing:** inspect the fixed seven-PUC mesh, program a tunable splitter, reroute its output and compensate unequal path losses.
-- **LO3. Programmable Ring Resonator:** close a four-BUL round trip, compare the full mesh response with an analytical check, and study FSR, critical coupling, phase tuning and opening the loop.
+- **Exercise 1. Programmable Coupler:** set a target PUC power split, distinguish common phase from power coupling, and observe unequal path losses at the external mesh outputs.
+- **Exercise 2. Ring Resonator:** measure FSR, compare coupling regimes, and tune a resonance by changing the round-trip phase on the same mesh.
 
-The notebook contains executable starting examples, figures and answer cells. Students change the programming parameters and explain the resulting optical responses. The optional connection to Lab 4 heater calibration is conceptual and does not load files from that repository. Suggested duration: 2.5–3 hours.
+The student notebook is designed for **2 hours**, with executable starting code and two answer sections. The explanatory diagrams and reference plots are visible before running the cells; answer sections remain blank. Setup and the guided introduction take about 20 minutes, Exercise 1 about 40 minutes, Exercise 2 about 50 minutes, and discussion/submission about 10 minutes. Install the environment before class.
+
+The original [extended notebook](./50_Programmable_Photonics.ipynb) is retained unchanged as an instructor/reference version. Advanced routing, loss compensation, solver derivation, opening the loop and heater-calibration extensions are not required for the two-hour student session.
 
 ## Model checks
 
@@ -72,7 +73,8 @@ For notebook validation or re-execution tooling, install the optional dependenci
 
 ## Repository contents
 
-- [`50_Programmable_Photonics.ipynb`](./50_Programmable_Photonics.ipynb) — student notebook, including example outputs and figures.
+- [`50_Programmable_Photonics_STUDENT.ipynb`](./50_Programmable_Photonics_STUDENT.ipynb) — two-hour student notebook with two exercises, visible explanatory figures and blank answer sections.
+- [`50_Programmable_Photonics.ipynb`](./50_Programmable_Photonics.ipynb) — extended reference notebook, preserved unchanged.
 - [`programmable_photonics.py`](./programmable_photonics.py) — compact PUC models, square-mesh connectivity, reciprocal feedback solver and schematic plotting.
 - [`tests/test_physics.py`](./tests/test_physics.py) — physical consistency checks.
 - [`TEACHING_GUIDE.md`](./TEACHING_GUIDE.md) — Spanish teaching notes, suggested timing and reference answers.
